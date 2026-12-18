@@ -1,7 +1,6 @@
 # 1151VR-HW8-414262351-DPT
 
-- YouTube : <請貼上YouTube連結>
-- GitHub : <https://github.com/cheese91383/1151VR-HW8-414262351-DPT>
+- YouTube : <https://youtu.be/sqTI2kaqhc8?si=3HXFS9EvAfb6pJzN>
 
 ## 專案截圖
 
